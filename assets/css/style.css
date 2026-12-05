@@ -1504,7 +1504,7 @@ body:not(.pf-menu-open) .pf-menu-footer {
         padding: 55px 0;
     }
     .pf-profile-left h2 {
-        font-size: 75px;
+        font-size: 36px;
         letter-spacing: -4px;
     }
     .pf-profile-right h3 {
@@ -1545,7 +1545,7 @@ body:not(.pf-menu-open) .pf-menu-footer {
         padding: 40px 0;
     }
     .pf-profile-left h2 {
-        font-size: 75px;
+        font-size: 36px;
         letter-spacing: -4px;
     }
     .pf-profile-decoration {
@@ -1584,8 +1584,8 @@ body:not(.pf-menu-open) .pf-menu-footer {
 }
 @media (max-width: 480px) {
     .pf-profile-left h2 {
-        font-size: 65px;
-        letter-spacing: -3px;
+        font-size: 36px;
+        letter-spacing: -2px;
     }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -2648,7 +2648,7 @@ body:not(.pf-menu-open) .pf-menu-footer {
         width: 9px;
     }
     .pf-skill-learning-text {
-        font-size: 50px;
+        font-size: 36px;
     }
     .pf-skills-tools {
         margin-top: 25px;
