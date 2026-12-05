@@ -206,6 +206,7 @@
     }
 })();
 /* ================ End Navigation Section ================ */
+
 /* ================ Start Hero Section ================ */
 (() => {
     const hero = document.querySelector(".pf-hero");
@@ -232,7 +233,7 @@
 
     function createParticles() {
         particles = [];
-        const count = width <= 767 ? 1400 : 3000;
+        const count = window.innerWidth <= 767 ? 850 : 3000;
         const goldenAngle = Math.PI * (3 - Math.sqrt(5));
 
         for (let i = 0; i < count; i++) {
@@ -263,7 +264,10 @@
 
         centerX = visualRect.left - heroRect.left + visualRect.width / 2;
         centerY = visualRect.top - heroRect.top + visualRect.height / 2;
-        radius = Math.min(visualRect.width * 0.36, visualRect.height * 0.37);
+        const isMobile = window.innerWidth <= 767;
+        radius = isMobile
+            ? Math.min(visualRect.width, visualRect.height) * 0.34
+            : Math.min(visualRect.width * 0.36, visualRect.height * 0.37);
 
         createParticles();
         if (reducedMotion.matches || !visible) drawSphere(0);
@@ -311,7 +315,7 @@
             const py = centerY + y * perspective;
             const depth = Math.max(0, Math.min(1, (z / (radius * 1.3) + 1) / 2));
             const alpha = 0.09 + depth * 0.75;
-            const size = p.size * perspective * (0.6 + depth * 0.65);
+            const size = p.size * perspective * (0.6 + depth * 0.65) * (window.innerWidth <= 767 ? 0.65 : 1);
 
             ctx.beginPath();
             ctx.arc(px, py, size, 0, Math.PI * 2);

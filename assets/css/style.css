@@ -1250,12 +1250,44 @@ body.pf-menu-open .pf-hero {
     pointer-events: none;
 }
 @media (max-width: 767px) {
-    #pf-hero-canvas,
-    .pf-hero-visual {
-        display: none;
+    #pf-hero-canvas {
+        display: block;
+    }
+    .pf-hero {
+        min-height: auto;
+    }
+    .pf-hero-inner {
+        min-height: auto;
+        padding-top: 155px;
+        padding-bottom: 30px;
+        justify-content: flex-start;
     }
     .pf-hero-main {
-        gap: 0;
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .pf-hero-visual {
+        display: block;
+        width: 170px;
+        height: 170px;
+        margin: 0;
+    }
+    .pf-hero-scroll-wrap {
+        right: 16px;
+        bottom: 72.5px;
+    }
+    .pf-hero-scroll {
+        width: 85px;
+        height: 85px;
+    }
+}
+@media (max-width: 360px) {
+    .pf-hero-visual {
+        width: 145px;
+        height: 145px;
+    }
+    .pf-hero-scroll-wrap {
+        bottom: 60px;
     }
 }
 body:not(.pf-menu-open) .pf-menu {
