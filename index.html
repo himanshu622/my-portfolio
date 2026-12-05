@@ -1,965 +1,806 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-
-<head>
-  <meta charset="UTF-8">
-
-  <!-- Page Title -->
-  <title>Himanshu Sharma Portfolio</title>
-
-  <!-- Meta Tags -->
-  <meta name="author" content="himanshu sharma">
-
-  <!-- Viewport Meta-->
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
-  <!-- Template Favicon & Icons Start -->
-  <link rel="icon" type="image/png" sizes="96x96" href="img/favicon/favicon-96x96.png">
-  <link rel="icon" type="image/svg+xml" href="img/favicon/favicon.svg">
-  <link rel="shortcut icon" href="img/favicon/favicon.ico">
-  <link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png">
-  <meta name="apple-mobile-web-app-title" content="Himanshu Sharma Portfolio">
-  <link rel="manifest" href="img/favicon/site.webmanifest">
-  <!-- Template Favicon & Icons End -->
-
-  <!-- Facebook Metadata Start -->
-  <meta property="og:image:height" content="1200">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:title" content="Himanshu Sharma Portfolio">
-  <!-- Facebook Metadata End -->
-
-  <!-- Template Styles Start -->
-  <link rel="stylesheet" href="css/loaders/loader.css">
-  <link rel="stylesheet" type="text/css" href="css/plugins.css">
-  <link rel="stylesheet" type="text/css" href="css/main.css">
-  <!-- Template Styles End -->
-
-  <!-- Custom Browser Color Start -->
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#dcdce7">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111111">
-  <meta name="msapplication-navbutton-color" content="#111111">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <!-- Custom Browser Color End -->
-</head>
-
-<style>
-  @media only screen and (max-width:768px) {
-
-    .h2__title {
-      font-size: 20px;
-    }
-
-    .teaser__text {
-      font-size: 20px;
-    }
-  }
-</style>
-
-<body>
-
-  <!-- Loader Start -->
-  <div id="loader" class="loader">
-    <div id="loaderContent" class="loader__content">
-      <div class="loader__shadow"></div>
-      <div class="loader__box"></div>
-    </div>
-  </div>
-  <!-- Loader End -->
-
-  <!-- Header Start -->
-  <header id="header" class="header d-flex justify-content-between">
-
-    <!-- Navigation Menu Start -->
-    <div class="header__navigation">
-      <nav id="menu" class="menu">
-        <ul class="menu__list d-flex justify-content-start">
-          <li class="menu__item">
-            <a class="menu__link btn" href="#home">
-              <span class="menu__caption">Home</span>
-              <i class="ph-bold ph-house-simple"></i>
-            </a>
-          </li>
-          <li class="menu__item">
-            <a class="menu__link btn" href="#about">
-              <span class="menu__caption">About Me</span>
-              <i class="ph-bold ph-user"></i>
-            </a>
-          </li>
-          <li class="menu__item">
-            <a class="menu__link btn" href="#portfolio">
-              <span class="menu__caption">Portfolio</span>
-              <i class="ph-bold ph-squares-four"></i>
-            </a>
-          </li>
-
-          <li class="menu__item">
-            <a class="menu__link btn" href="#resume">
-              <span class="menu__caption">Resume</span>
-              <i class="ph-bold ph-article"></i>
-            </a>
-          </li>
-          <li class="menu__item">
-            <a class="menu__link btn" href="#contact">
-              <span class="menu__caption">Contact</span>
-              <i class="ph-bold ph-envelope"></i>
-            </a>
-          </li>
-        </ul>
-      </nav>
-    </div>
-    <!-- Navigation Menu End -->
-
-    <!-- Header Controls Start -->
-    <div class="header__controls d-flex justify-content-end">
-      <button id="color-switcher" class="color-switcher header__switcher btn" type="button" role="switch"
-        aria-label="light/dark mode" aria-checked="true"></button>
-      <a id="notify-trigger" class="header__trigger btn"
-        href="https://api.whatsapp.com/send?phone=917428538711&text=Hello%20Himanshu,%0A%0AI%20visited%20your%20profile%20and%20want%20to%20connect.%0A%0ARegards">
-        <span class="trigger__caption">Let's Talk</span>
-        <i class="ph-bold ph-chat-dots"></i>
-      </a>
-    </div>
-    <!-- Header Controls End -->
-
-  </header>
-  <!-- Header End -->
-
-  <!-- SVG Background Start -->
-  <div id="svgBackground" class="svg-background">
-    <!-- top svg item -->
-    <div class="background__svg01" data-speed="0.8">
-      <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="1000px" height="1000px"
-        viewBox="0 0 1000 1000" style="enable-background:new 0 0 1000 1000;" xml:space="preserve">
-        <style type="text/css">
-          .bg01 {
-            fill: url(#color-gradient);
-          }
-        </style>
-        <radialGradient id="color-gradient" cx="418.5665" cy="225.9685" r="499.9326" fx="866.8251" fy="4.6162"
-          gradientTransform="matrix(-0.6935 0.7207 -0.7207 -0.6935 953.1126 355.0528)" gradientUnits="userSpaceOnUse">
-          <stop offset="0" style="stop-color:#CEC4EF" />
-          <stop offset="1" style="stop-color:#CEC4EF;stop-opacity:0" />
-        </radialGradient>
-        <circle class="bg01" cx="500" cy="500" r="500" />
-      </svg>
-    </div>
-    <!-- bottom svg item -->
-    <div class="background__svg02" data-speed="0.4">
-      <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="429.6px" height="429.6px"
-        viewBox="0 0 429.6 429.6" style="enable-background:new 0 0 429.6 429.6;" xml:space="preserve">
-        <style type="text/css">
-          .bg02 {
-            fill: url(#color-gradient-2);
-          }
-        </style>
-        <g id="Layer_1-2">
-          <radialGradient id="color-gradient-2" cx="2213.9312" cy="-11537.4219" r="214.85" fx="2393.6191"
-            fy="-11419.6494" gradientTransform="matrix(1.902285e-02 0.9998 0.9998 -1.954636e-02 11706.5303 -2223.4016)"
-            gradientUnits="userSpaceOnUse">
-            <stop offset="0" style="stop-color:#CEC4EF" />
-            <stop offset="1" style="stop-color:#CEC4EF;stop-opacity:0" />
-          </radialGradient>
-          <path class="bg02"
-            d="M63,63C146.9-21,282.9-21,366.8,62.9s83.8,219.9-0.1,303.8s-219.9,83.9-303.8,0.1S-20.9,146.9,63,63z" />
-        </g>
-      </svg>
-    </div>
-  </div>
-  <!-- SVG Background End -->
-
-  <!-- Avatar Side Block Start -->
-  <div id="avatar" class="avatar">
-    <div class="avatar__container d-flex flex-column justify-content-lg-between">
-      <!-- image and logo -->
-      <div class="avatar__block">
-        <div class="avatar__logo d-flex align-items-center">
-          <div class="logo__image">
-            <!-- Your Logo Here!!! -->
-            <img src="./img/avatars/logo/hs-logo-white.png" alt="">
-            <linearGradient id="gradientFill" gradientUnits="userSpaceOnUse" x1="9.9604" y1="75.0338" x2="75.0387"
-              y2="9.9555">
-              <stop offset="0" style="stop-color:var(--accent)" />
-              <stop offset="1" style="stop-color:var(--secondary)" />
-            </linearGradient>
-            <path class="gradient-fill" d="M51,0H34C15.2,0,0,15.2,0,34v17c0,14.3,8.9,26.6,21.4,31.6c0,0,0,0,0,0l0,0C25.3,84.1,29.5,85,34,85h17
-                    c6,0,11.7-1.6,16.6-4.3c0.1-0.1,0.2-0.1,0.3-0.2C78.1,74.6,85,63.6,85,51V34C85,15.2,69.8,0,51,0z M83,51c0,10.7-5.3,20.2-13.4,26
-                    v-2.5v-3.9h3.9v-3.9h-3.9v-3.9h3.9v-3.9h-3.9H67v-3.9V51h-3.9v3.9v3.9h2.6v3.9v3.9v3.9h-3.9h-3.9v3.9h3.9h3.9v3.9v1
-                    C61.3,81.7,56.3,83,51,83H34c-4.5,0-8.7-0.9-12.6-2.6v-2v-3.9h3.9h3.9v-3.9h-3.9h-3.9v-3.9v-3.9v-3.9H24v-3.9V51h-3.9v3.9v3.9h-2.6
-                    h-3.9v3.9h3.9v3.9h-3.9v3.9h3.9v3.9v3.9C8.2,72.8,2,62.6,2,51V34C2,16.4,16.4,2,34,2h17c17.6,0,32,14.4,32,32V51z M50.1,54.9H54
-                    v3.9v3.9h-3.9v-3.9V54.9z M33.1,54.9H37v3.9v3.9h-3.9v-3.9V54.9z M27.9,51H24v-3.9v-3.9v-3.9h3.9v3.9v3.9V51z M31.8,39.3h-3.9v-3.9
-                    h3.9V39.3z M31.8,43.2v-3.9h3.9v3.9H31.8z M63.1,47.1V51h-3.9v-3.9v-3.9v-3.9h3.9v3.9V47.1z M35.7,47.1v-3.9h3.9h3.9h3.9h3.9v3.9
-                    h-3.9h-3.9h-3.9H35.7z M59.2,39.3h-3.9v-3.9h3.9V39.3z M55.3,43.2h-3.9v-3.9h3.9V43.2z" />
-            </g>
-            </svg>
-          </div>
-          <div class="logo__caption">
-            <a href="index.html">
-              <p>Himanshu Sharma</p>
-            </a>
-          </div>
-        </div>
-        <div class="avatar__image">
-          <a href="index.html"> <img src="./img/avatars/himanshu5.jpg" alt="Himanshu Sharma Portfolio"></a>
-        </div>
-      </div>
-      <!-- data caption #1 -->
-      <div class="avatar__block">
-        <h6>
-          <small class="top">Specialization:</small>
-          Frontend Developer
-        </h6>
-      </div>
-      <!-- data caption #2 -->
-      <div class="avatar__block">
-        <h6>
-          <small class="top">Based in:</small>
-          New Delhi
-        </h6>
-      </div>
-      <!-- socials and CTA button -->
-      <div class="avatar__block">
-        <div class="avatar__socials">
-          <ul class="socials-square d-flex justify-content-between">
-            <li class="socials-square__item">
-              <a class="socials-square__link btn" href="https://www.behance.net/himanshusharma308" target="_blank"><i
-                  class="ph-bold ph-behance-logo"></i></a>
-            </li>
-            <li class="socials-square__item">
-              <a class="socials-square__link btn" href="https://www.instagram.com/" target="_blank"><i
-                  class="ph-bold ph-instagram-logo"></i></a>
-            </li>
-            <li class="socials-square__item">
-              <a class="socials-square__link btn" href="https://github.com/himanshu622" target="_blank">
-                <i class="ph-bold ph-github-logo"></i>
-              </a>
-            </li>
-
-            <li class="socials-square__item">
-              <a class="socials-square__link btn"
-                href="https://www.linkedin.com/feed/?trk=sem-ga_campid.14650114788_asid.150089839322_crid.656569072777_kw.www%20linkedin_d.c_tid.kwd-2246447582_n.g_mt.e_geo.1007820"
-                target="_blank">
-                <i class="ph-bold ph-linkedin-logo"></i>
-              </a>
-            </li>
-
-            <li class="socials-square__item">
-              <a class="socials-square__link btn"
-                href="https://api.whatsapp.com/send?phone=917428538711&text=Hello%20Himanshu,%0A%0AI%20visited%20your%20profile%20and%20want%20to%20connect.%0A%0ARegards"
-                target="_blank">
-                <i class="ph-bold ph-whatsapp-logo"></i>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- Avatar Side Block End -->
-
-  <!-- Page Content Start -->
-  <div id="content" class="content">
-    <div class="content__wrapper">
-
-      <!-- Intro Section Start -->
-      <section id="home" class="main intro">
-
-        <!-- Headline Start -->
-        <div id="headline" class="headline d-flex align-items-start flex-column">
-          <p class="headline__subtitle animate-headline">
-            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="13px" height="13px" viewBox="0 0 13 13"
-              fill="currentColor">
-              <path fill="currentColor" d="M5.6,12.6c-0.5-0.8-0.7-2.4-1.7-3.5c-1-1-2.7-1.2-3.5-1.7C-0.1,7-0.1,6,0.4,5.6c0.8-0.5,2.3-0.6,3.5-1.8
-                  C5,2.8,5.1,1.2,5.6,0.4C6-0.1,7-0.1,7.4,0.4c0.5,0.8,0.7,2.4,1.8,3.5c1.2,1.2,2.6,1.2,3.5,1.7c0.6,0.4,0.6,1.4,0,1.7
-                  C11.8,7.9,10.2,8,9.1,9.1c-1,1-1.2,2.7-1.7,3.5C7,13.1,6,13.1,5.6,12.6z" />
-            </svg>
-            <span>Hello!</span>
-          </p>
-          <h1 class="headline__title animate-headline">I'm Himanshu Sharma</h1>
-          <h3 class="headline__title animate-headline">Frontend developer</h3>
-          <div class="headline__btnholder d-flex flex-column flex-sm-row">
-            <a class="btn mobile-vertical btn-default btn-hover btn-hover-accent-mobile animate-headline"
-              href="#portfolio">
-              <span class="btn-caption">My Works</span>
-              <i class="ph-bold ph-squares-four"></i>
-            </a>
-            <a class="btn mobile-vertical btn-default btn-hover btn-hover-outline-mobile animate-headline"
-              href="./img/works/HIMANSHU-SHARMA-RESUME.pdf">
-              <span class="btn-caption">Download CV</span>
-              <i class="ph-bold ph-download-simple"></i>
-            </a>
-          </div>
-        </div>
-        <!-- Headline End -->
-
-        <!-- Scroll Button Start -->
-        <div class="rotating-btn">
-          <a href="#portfolio" class="rotating-btn__link slide-down">
-            <!-- SVG rotating text -->
-            <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
-              y="0px" viewBox="0 0 120 120" style="enable-background:new 0 0 120 120;" xml:space="preserve"
-              class="animate-rotation" data-value="360">
-              <defs>
-                <path id="textPath"
-                  d="M110,59.5c0,27.6-22.4,50-50,50s-50-22.4-50-50s22.4-50,50-50S110,31.9,110,59.5z" />
-              </defs>
-              <g>
-                <use xlink:href="#textPath" fill="none"></use>
-                <text>
-                  <!-- button text here!!! -->
-                  <textPath xlink:href="#textPath">Scroll for More * Scroll for More * </textPath>
-                </text>
-              </g>
-            </svg>
-            <!-- arrow icon -->
-            <i class="ph-bold ph-arrow-down"></i>
-          </a>
-        </div>
-        <!-- Scroll Button End -->
-
-      </section>
-      <!-- Intro Section End -->
-
-
-      <!-- About Section Start -->
-      <section id="about" class="inner about">
-
-        <!-- Content Block - H2 Section Title Start -->
-        <div class="content__block section-grid-title">
-          <p class="h2__subtitle animate-in-up">
-            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="13px" height="13px" viewBox="0 0 13 13"
-              fill="currentColor">
-              <path fill="currentColor" d="M5.6,12.6c-0.5-0.8-0.7-2.4-1.7-3.5c-1-1-2.7-1.2-3.5-1.7C-0.1,7-0.1,6,0.4,5.6c0.8-0.5,2.3-0.6,3.5-1.8
-                  C5,2.8,5.1,1.2,5.6,0.4C6-0.1,7-0.1,7.4,0.4c0.5,0.8,0.7,2.4,1.8,3.5c1.2,1.2,2.6,1.2,3.5,1.7c0.6,0.4,0.6,1.4,0,1.7
-                  C11.8,7.9,10.2,8,9.1,9.1c-1,1-1.2,2.7-1.7,3.5C7,13.1,6,13.1,5.6,12.6z" />
-            </svg>
-            <span>About Me</span>
-          </p>
-          <h2 class="h2__title animate-in-up">Transforming Ideas Into Impactful Web Experiences</h2>
-        </div>
-        <!-- Content Block - H2 Section Title End -->
-
-
-
-        <!-- Content Block - About Me Data Start -->
-        <div class="content__block grid-block block-large">
-          <div class="container-fluid p-0">
-            <div class="row g-0 justify-content-between">
-
-              <!-- About Me Description Start -->
-              <div class="col-12 col-xl-10 grid-item about-descr">
-                <p class="about-descr__text animate-in-up">
-                  I am a creative web designer focused on building modern, user-friendly, and visually appealing
-                  websites. My approach goes beyond aesthetics—I believe in creating designs that are functional,
-                  engaging, and aligned with the brand’s identity.
-                </p>
-                <p class="about-descr__text animate-in-up">
-                  With hands-on experience in HTML, CSS, JavaScript, and Bootstrap, I transform ideas into responsive
-                  and effective digital solutions. Every project I work on is driven by attention to detail, clean
-                  design, and seamless user experience. I am passionate about continuous learning and crafting designs
-                  that not only look good but also deliver real value.
-                </p>
-              </div>
-              <!-- About Me Description End -->
-
-
-
-            </div>
-          </div>
-        </div>
-        <!-- Content Block - About Me Data End -->
-
-
-
-      </section>
-      <!-- About Section End -->
-
-      <!-- Portfolio Section Start -->
-      <section id="portfolio" class="inner inner-first portfolio p-0">
-
-        <!-- Content Block - H2 Section Title Start -->
-        <div class="content__block section-grid-title">
-          <p class="h2__subtitle animate-in-up">
-            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="13px" height="13px" viewBox="0 0 13 13"
-              fill="currentColor">
-              <path fill="currentColor" d="M5.6,12.6c-0.5-0.8-0.7-2.4-1.7-3.5c-1-1-2.7-1.2-3.5-1.7C-0.1,7-0.1,6,0.4,5.6c0.8-0.5,2.3-0.6,3.5-1.8
-                  C5,2.8,5.1,1.2,5.6,0.4C6-0.1,7-0.1,7.4,0.4c0.5,0.8,0.7,2.4,1.8,3.5c1.2,1.2,2.6,1.2,3.5,1.7c0.6,0.4,0.6,1.4,0,1.7
-                  C11.8,7.9,10.2,8,9.1,9.1c-1,1-1.2,2.7-1.7,3.5C7,13.1,6,13.1,5.6,12.6z" />
-            </svg>
-            <span>Portfolio</span>
-          </p>
-
-          <h2 class="h2__title animate-in-up">Check out my featured projects </h2>
-
-        </div>
-        <!-- Content Block - H2 Section Title End -->
-
-        <!-- Content Block - Works Gallery Start -->
-        <div class="content__block grid-block">
-          <div class="container-fluid px-0 inner__gallery">
-            <div class="row gx-0 my-gallery" itemscope itemtype="http://schema.org/ImageGallery">
-
-
-              <!-- Works Gallery Single Item Start -->
-              <figure class="col-12 col-md-6 gallery__item grid-item animate-card-2" itemprop="associatedMedia"
-                itemscope itemtype="http://schema.org/ImageObject">
-
-                <a href="./img/works/experion.jpg" data-image="./img/works/experion.jpg" class="gallery__link"
-                  itemprop="contentUrl" data-size="416x300">
-                  <img src="./img/works/experion.jpg" class="gallery__image" itemprop="thumbnail"
-                    alt="Image description">
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Himanshu Sharma Portfolio</title>
+        <link rel="stylesheet" href="assets/css/style.css" />
+    </head>
+    <body>
+        <!-- ================ Start Navigation Section ================ -->
+        <header class="pf-header">
+            <div class="container pf-header-inner">
+                <a href="#home" class="pf-logo" aria-label="Home">
+                    <img src="./assets/images/logo/hs-logo-white.png" alt="Himanshu Sharma" />
                 </a>
-
-                <figcaption class="gallery__descr opposite" itemprop="caption description">
-                  <a href="https://www.estateandacres.com/" target="_blank">
-                    <h5>Go To Live</h5>
-                  </a>
-                  <p class="small">A modern real estate website showcasing premium land and property listings.</p>
-                </figcaption>
-
-              </figure>
-              <!-- Works Gallery Single Item End -->
-
-              <!-- Works Gallery Single Item Start -->
-              <figure class="col-12 col-md-6 gallery__item grid-item animate-card-2" itemprop="associatedMedia"
-                itemscope itemtype="http://schema.org/ImageObject">
-                <a href="./img/works/american.jpg" data-image="./img/works/american.jpg" class="gallery__link"
-                  itemprop="contentUrl" data-size="416x300">
-                  <img src="./img/works/american.jpg" class="gallery__image" itemprop="thumbnail"
-                    alt="Image description">
-                </a>
-                <figcaption class="gallery__descr opposite" itemprop="caption description">
-                  <a href="https://americairlineservice.online/" target="_blank">
-                    <h5>Go To Live</h5>
-                  </a>
-                  <p class="small">A customer service website focused on assisting with American Airlines flight
-                    bookings, changes, and reservation support.
-                  </p>
-                </figcaption>
-              </figure>
-              <!-- Works Gallery Single Item End -->
-
-
-              <!-- Works Gallery Single Item Start -->
-              <figure class="col-12 col-md-6 gallery__item grid-item animate-card-2" itemprop="associatedMedia"
-                itemscope itemtype="http://schema.org/ImageObject">
-                <a href="./img/works/loffeti.jpg" data-image="./img/works/loffeti.jpg" class="gallery__link"
-                  itemprop="contentUrl" data-size="416x300">
-                  <img src="./img/works/loffeti.jpg" class="gallery__image" itemprop="thumbnail"
-                    alt="Image description">
-                </a>
-
-                <figcaption class="gallery__descr" itemprop="caption description">
-                  <a href="https://lofetti.com/" target="_blank">
-                    <h5>Go To Live</h5>
-                  </a>
-                  <p class="small">Lofetti’s website showcases bespoke interior solutions with a focus on premium
-                    materials and modern craftsmanship.
-                  </p>
-                </figcaption>
-              </figure>
-
-
-              <!-- Works Gallery Single Item Start -->
-              <figure class="col-12 col-md-6 gallery__item grid-item animate-card-2" itemprop="associatedMedia"
-                itemscope itemtype="http://schema.org/ImageObject">
-                <a href="./img/works/delta.jpg" data-image="./img/works/delta.jpg" class="gallery__link"
-                  itemprop="contentUrl" data-size="416x300">
-                  <img src="./img/works/delta.jpg" class="gallery__image" itemprop="thumbnail" alt="Image description">
-                </a>
-                <figcaption class="gallery__descr opposite" itemprop="caption description">
-                  <a href="https://deltaairservice.online/" target="_blank">
-                    <h5>Go To Live</h5>
-                  </a>
-                  <p class="small">Delta Air Service Online provides travel booking support, ticket cancellations,
-                    itinerary changes, and flight assistance services.
-                  </p>
-                </figcaption>
-              </figure>
-              <!-- Works Gallery Single Item End -->
-
-
-
-
-
-
+                <button class="pf-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="pf-menu">
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
+        </header>
 
-            <div class="d-flex justify-content-center mt-5">
-              <a class="btn mobile-vertical btn-default btn-hover btn-hover-accent-mobile animate-headline"
-                href="projects.html">
-                <span class="btn-caption">Explore More Projects</span>
-                <i class="ph-bold ph-squares-four"></i>
-              </a>
+        <nav class="pf-menu" id="pf-menu" aria-label="Main navigation" aria-hidden="true" inert>
+            <div class="pf-menu-inner">
+                <div class="pf-menu-top">
+                    <p>Himanshu Sharma — Frontend Developer</p>
+                </div>
+
+                <div class="pf-menu-content">
+                    <div class="pf-menu-links">
+                        <a href="#home" style="--i: 0"><span>Home</span><small>↗</small></a>
+                        <a href="#profile" style="--i: 1"><span>About</span><small>↗</small></a>
+                        <a href="#work" style="--i: 2"><span>Work</span><small>↗</small></a>
+                        <a href="#contact" style="--i: 3"><span>Contact</span><small>↗</small></a>
+                    </div>
+
+                    <div class="pf-menu-info">
+                        <span class="pf-menu-label"><i></i> OPEN TO OPPORTUNITIES</span>
+                        <h2>Let's create<br />something <em>great.</em></h2>
+                        <p>
+                            I'm a frontend developer focused on building modern, responsive and interactive digital experiences with clean
+                            code and thoughtful design.
+                        </p>
+                        <a href="#contact" class="pf-menu-contact">
+                            <span>Let's Get in Touch</span>
+                            <span class="pf-menu-contact-icon">↗</span>
+                        </a>
+                        <div class="pf-menu-socials">
+                            <a href="https://www.linkedin.com/in/himanshu-sharma-971a4a2b6/" target="_blank" rel="noopener noreferrer"
+                                >LinkedIn <i>↗</i></a
+                            >
+                            <a href="https://github.com/himanshu622" target="_blank" rel="noopener noreferrer">GitHub <i>↗</i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pf-menu-footer">
+                    <span>© 2026 Himanshu Sharma</span>
+                    <span>DESIGNED & DEVELOPED BY ME</span>
+                </div>
             </div>
-          </div>
+        </nav>
+        <!-- ================ End Navigation Section ================ -->
+        <main>
+            <!-- ================ Start Hero Section ================ -->
+            <section class="pf-hero" id="home">
+                <canvas id="pf-hero-canvas" aria-hidden="true"></canvas>
+                <div class="container pf-hero-inner">
+                    <div class="pf-hero-main">
+                        <div class="pf-hero-content">
+                            <div class="pf-hero-reveal">
+                                <div class="pf-hero-label">
+                                    <span class="pf-hero-star">✳</span>
+                                    FRONTEND DEVELOPER
+                                </div>
+                            </div>
+                            <div class="pf-hero-heading">
+                                <div class="pf-hero-reveal">
+                                    <h1>Design. Code.<br /><span>Create.</span></h1>
+                                </div>
+                            </div>
+                            <div class="pf-hero-reveal">
+                                <div class="pf-hero-intro">
+                                    <p>
+                                        I turn creative ideas into responsive, interactive and high-performing websites with clean code and
+                                        thoughtful design.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="pf-hero-reveal">
+                                <div class="pf-hero-actions">
+                                    <a href="#work" class="pf-btn">
+                                        <span class="pf-btn-text">
+                                            <span>Explore My Work</span>
+                                            <span aria-hidden="true">Explore My Work</span>
+                                        </span>
+                                        <span class="pf-btn-icon" aria-hidden="true">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                                <path
+                                                    d="M5 19L19 5M5 5H19V19"
+                                                    stroke="currentColor"
+                                                    stroke-width="1.6"
+                                                    stroke-linecap="round"
+                                                    stroke-linejoin="round"
+                                                />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                    <a href="./assets/images/resume/HimanshuSh Resume.pdf" download class="pf-btn">
+                                        <span class="pf-btn-text">
+                                            <span>Download Resume</span>
+                                            <span aria-hidden="true">Download Resume</span>
+                                        </span>
+                                        <span class="pf-btn-icon" aria-hidden="true">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                                <path
+                                                    d="M12 3V15M7 10L12 15L17 10M4 16V21H20V16"
+                                                    stroke="currentColor"
+                                                    stroke-width="1.6"
+                                                    stroke-linecap="round"
+                                                    stroke-linejoin="round"
+                                                />
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pf-hero-visual" aria-hidden="true"></div>
+                    </div>
+                    <div class="pf-hero-scroll-wrap">
+                        <a href="#profile" class="pf-hero-scroll" aria-label="Scroll to explore">
+                            <svg class="pf-scroll-text" viewBox="0 0 120 120" aria-hidden="true">
+                                <defs>
+                                    <path id="pf-scroll-circle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" />
+                                </defs>
+                                <text>
+                                    <textPath href="#pf-scroll-circle" textLength="282">SCROLL TO EXPLORE ✳ SCROLL TO EXPLORE ✳</textPath>
+                                </text>
+                            </svg>
+                            <span class="pf-scroll-arrow" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M12 3V21M5 14L12 21L19 14"
+                                        stroke="currentColor"
+                                        stroke-width="1.4"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!-- ================ End Hero Section ================ -->
+
+            <!-- ================ Start Profile Section ================ -->
+            <section class="pf-profile" id="profile">
+                <div class="container">
+                    <div class="pf-profile-top pf-profile-reveal">
+                        <div class="pf-profile-label">
+                            <span>✳</span>
+                            A LITTLE ABOUT ME
+                        </div>
+                        <span class="pf-profile-index">(01 — PROFILE)</span>
+                    </div>
+                    <div class="pf-profile-main">
+                        <div class="pf-profile-left pf-profile-reveal">
+                            <h2>Behind the <br /><span>Pixels.</span></h2>
+                            <div class="pf-profile-decoration">
+                                <span></span>
+                                <span>DESIGN WITH PURPOSE.<br />DEVELOP WITH PASSION.</span>
+                            </div>
+                        </div>
+                        <div class="pf-profile-right pf-profile-reveal">
+                            <h3>I turn ideas into meaningful digital experiences.</h3>
+                            <p>
+                                I'm <strong>Himanshu Sharma</strong>, a frontend developer focused on creating modern, interactive and
+                                high-performing websites. I bring creative concepts to life through thoughtful design, clean development and
+                                intuitive user experiences.
+                            </p>
+                            <p>
+                                With hands-on experience across diverse web projects, I focus on responsive layouts, smooth interactions,
+                                performance and attention to detail. My goal is to build digital experiences that are visually compelling,
+                                functionally reliable and effortless to use.
+                            </p>
+                            <a href="#contact" class="pf-btn">
+                                <span class="pf-btn-text">
+                                    <span>Let's Connect</span>
+                                    <span aria-hidden="true">Let's Connect</span>
+                                </span>
+                                <span class="pf-btn-icon" aria-hidden="true">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path
+                                            d="M5 19L19 5M5 5H19V19"
+                                            stroke="currentColor"
+                                            stroke-width="1.6"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        />
+                                    </svg>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="pf-profile-bottom pf-profile-reveal">
+                        <div class="pf-profile-item">
+                            <span class="pf-profile-item-index">01 /</span>
+                            <h3>3+</h3>
+                            <p>Years of Experience</p>
+                        </div>
+                        <div class="pf-profile-item">
+                            <span class="pf-profile-item-index">02 /</span>
+                            <h3>Frontend</h3>
+                            <p>Creative Design & Development</p>
+                        </div>
+                        <div class="pf-profile-item">
+                            <span class="pf-profile-item-index">03 /</span>
+                            <h3>Performance</h3>
+                            <p>Fast & Optimized Websites</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ================ End Profile Section ================ -->
+
+            <!-- ================ Start Works Section ================ -->
+            <section class="pf-works" id="work">
+                <div class="container">
+                    <div class="pf-works-top pf-work-reveal">
+                        <div class="pf-works-label">
+                            <span>✳</span>
+                            A COLLECTION OF MY WORK
+                        </div>
+                        <span class="pf-works-index">(02 — WORKS)</span>
+                    </div>
+                    <div class="pf-works-heading pf-work-reveal">
+                        <h2>Selected <span>Works.</span></h2>
+                        <p>A selection of projects where creativity meets functionality, crafted with attention to every detail.</p>
+                    </div>
+                    <div class="pf-works-grid">
+                        <!-- Reevazi Website -->
+                        <article class="pf-work-card pf-work-reveal">
+                            <a href="reevazi.html" class="pf-work-link">
+                                <div class="pf-work-image">
+                                    <img src="./projects/1.png" alt="Reevazi Website" loading="lazy" />
+                                    <span class="pf-work-arrow">
+                                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                            <path
+                                                d="M5 19L19 5M5 5H19V19"
+                                                stroke="currentColor"
+                                                stroke-width="1.5"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                        </svg>
+                                    </span>
+                                </div>
+                                <div class="pf-work-details">
+                                    <div class="pf-work-content">
+                                        <h3>Reevazi</h3>
+                                        <p>Luxury Dining &amp; Hospitality</p>
+                                    </div>
+                                    <div class="pf-work-meta">
+                                        <span class="pf-work-number">01</span>
+                                        <span class="pf-work-year">2026</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </article>
+                        <!-- Diamond Exchange Website -->
+                        <article class="pf-work-card pf-work-reveal">
+                            <a href="diamondexchange.html" class="pf-work-link">
+                                <div class="pf-work-image">
+                                    <img src="./projects/2.png" alt="Diamond Exchange Website" loading="lazy" />
+                                    <span class="pf-work-arrow">
+                                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                            <path
+                                                d="M5 19L19 5M5 5H19V19"
+                                                stroke="currentColor"
+                                                stroke-width="1.5"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                        </svg>
+                                    </span>
+                                </div>
+                                <div class="pf-work-details">
+                                    <div class="pf-work-content">
+                                        <h3>Diamond Exchange</h3>
+                                        <p>Sports &amp; Online Gaming Platform</p>
+                                    </div>
+                                    <div class="pf-work-meta">
+                                        <span class="pf-work-number">02</span>
+                                        <span class="pf-work-year">2026</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </article>
+                        <!-- BMZ Website -->
+                        <article class="pf-work-card pf-work-reveal">
+                            <a href="bmz.html" class="pf-work-link">
+                                <div class="pf-work-image">
+                                    <img src="./projects/3.png" alt="BMZ Building Concepts Website" loading="lazy" />
+                                    <span class="pf-work-arrow">
+                                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                                            <path
+                                                d="M5 19L19 5M5 5H19V19"
+                                                stroke="currentColor"
+                                                stroke-width="1.5"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                        </svg>
+                                    </span>
+                                </div>
+                                <div class="pf-work-details">
+                                    <div class="pf-work-content">
+                                        <h3>BMZ Building Concepts</h3>
+                                        <p>Architecture &amp; Outdoor Living</p>
+                                    </div>
+                                    <div class="pf-work-meta">
+                                        <span class="pf-work-number">03</span>
+                                        <span class="pf-work-year">2026</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+                    <div class="pf-works-bottom pf-work-reveal">
+                        <a href="projects.html" class="pf-btn">
+                            <span class="pf-btn-text">
+                                <span>Explore More Projects</span>
+                                <span aria-hidden="true">Explore More Projects</span>
+                            </span>
+                            <span class="pf-btn-icon" aria-hidden="true">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M5 19L19 5M5 5H19V19"
+                                        stroke="currentColor"
+                                        stroke-width="1.6"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!-- ================ End Works Section ================ -->
+
+            <!-- ================ Start Skills Section ================ -->
+            <section class="pf-skills" id="skills">
+                <div class="container">
+                    <div class="pf-skills-top pf-skills-reveal">
+                        <div class="pf-skills-label">
+                            <span>✳</span>
+                            MY DIGITAL TOOLKIT
+                        </div>
+                        <span class="pf-skills-index">(03 — EXPERTISE)</span>
+                    </div>
+                    <div class="pf-skills-heading pf-skills-reveal">
+                        <h2>Skills &<br /><span>Expertise.</span></h2>
+                        <p>A combination of creative thinking, technical knowledge and modern tools to bring digital ideas to life.</p>
+                    </div>
+                    <div class="pf-skills-grid">
+                        <div class="pf-skill-card pf-skill-featured pf-skills-reveal">
+                            <div class="pf-skill-card-top">
+                                <span class="pf-skill-number">01 / DEVELOPMENT</span>
+                            </div>
+                            <div class="pf-skill-code" aria-hidden="true">
+                                <span>&lt;developer&gt;</span>
+                                <span>&nbsp;&nbsp;design: creative;</span>
+                                <span>&nbsp;&nbsp;code: clean;</span>
+                                <span>&nbsp;&nbsp;experience: seamless;</span>
+                                <span>&lt;/developer&gt;</span>
+                            </div>
+                            <div class="pf-skill-content">
+                                <h3>Frontend Design & Development</h3>
+                                <p>Crafting modern, responsive and interactive websites with clean code and thoughtful design.</p>
+                                <div class="pf-skill-tags">
+                                    <span>HTML5</span>
+                                    <span>CSS3</span>
+                                    <span>JavaScript</span>
+                                    <span>Bootstrap</span>
+                                    <span>jQuery</span>
+                                    <span>Git</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pf-skill-card pf-skill-responsive pf-skills-reveal">
+                            <div class="pf-skill-card-top">
+                                <span class="pf-skill-number">02 / RESPONSIVE</span>
+                            </div>
+                            <div class="pf-skill-devices" aria-hidden="true">
+                                <div class="pf-device-desktop">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <div class="pf-device-mobile">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                            <div class="pf-skill-content">
+                                <h3>Responsive Design</h3>
+                                <p>Seamless experiences across every screen and device.</p>
+                            </div>
+                        </div>
+                        <div class="pf-skill-card pf-skill-motion pf-skills-reveal">
+                            <div class="pf-skill-card-top">
+                                <span class="pf-skill-number">03 / INTERACTION</span>
+                            </div>
+                            <div class="pf-skill-orbit" aria-hidden="true">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <i>✳</i>
+                            </div>
+                            <div class="pf-skill-content">
+                                <h3>Motion & Animation</h3>
+                                <p>Thoughtful interactions that make websites feel alive.</p>
+                            </div>
+                        </div>
+                        <div class="pf-skill-card pf-skill-performance pf-skills-reveal">
+                            <div class="pf-skill-card-top">
+                                <span class="pf-skill-number">04 / OPTIMIZATION</span>
+                            </div>
+                            <div class="pf-skill-bars" aria-hidden="true">
+                                <span style="--bar-height: 25%; --i: 0"></span>
+                                <span style="--bar-height: 40%; --i: 1"></span>
+                                <span style="--bar-height: 35%; --i: 2"></span>
+                                <span style="--bar-height: 60%; --i: 3"></span>
+                                <span style="--bar-height: 50%; --i: 4"></span>
+                                <span style="--bar-height: 75%; --i: 5"></span>
+                                <span style="--bar-height: 65%; --i: 6"></span>
+                                <span style="--bar-height: 95%; --i: 7"></span>
+                            </div>
+                            <div class="pf-skill-content">
+                                <h3>Web Performance</h3>
+                                <p>Optimized assets, efficient code and faster loading experiences.</p>
+                            </div>
+                        </div>
+                        <div class="pf-skill-card pf-skill-cms pf-skills-reveal">
+                            <div class="pf-skill-card-top">
+                                <span class="pf-skill-number">05 / CMS</span>
+                            </div>
+                            <div class="pf-skill-wp" aria-hidden="true">
+                                <span>W</span>
+                            </div>
+                            <div class="pf-skill-content">
+                                <h3>WordPress</h3>
+                                <p>Content management, website customization and updates.</p>
+                            </div>
+                        </div>
+                        <div class="pf-skill-card pf-skill-learning pf-skills-reveal">
+                            <div class="pf-skill-card-top">
+                                <span class="pf-skill-number">06 / GROWTH</span>
+                            </div>
+                            <div class="pf-skill-learning-text">
+                                <span>Always</span>
+                                <span>Learning.</span>
+                            </div>
+                            <div class="pf-skill-content">
+                                <p>Exploring new technologies, improving my craft and evolving with the web.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pf-skills-tools pf-skills-reveal">
+                        <div class="pf-skills-tools-label">
+                            <span></span>
+                            TECHNOLOGIES & TOOLS
+                        </div>
+                        <div class="pf-skills-marquee">
+                            <div class="pf-skills-track">
+                                <div class="pf-skills-group">
+                                    <span>HTML5</span><i>✳</i> <span>CSS3</span><i>✳</i> <span>JavaScript</span><i>✳</i> <span>jQuery</span
+                                    ><i>✳</i> <span>PHP</span><i>✳</i> <span>Bootstrap</span><i>✳</i> <span>WordPress</span><i>✳</i>
+                                    <span>Photoshop</span><i>✳</i> <span>Canva</span><i>✳</i> <span>Git</span><i>✳</i> <span>GitHub</span
+                                    ><i>✳</i> <span>FileZilla</span><i>✳</i> <span>VS Code</span><i>✳</i>
+                                </div>
+                                <div class="pf-skills-group" aria-hidden="true">
+                                    <span>HTML5</span><i>✳</i> <span>CSS3</span><i>✳</i> <span>JavaScript</span><i>✳</i> <span>jQuery</span
+                                    ><i>✳</i> <span>PHP</span><i>✳</i> <span>Bootstrap</span><i>✳</i> <span>WordPress</span><i>✳</i>
+                                    <span>Photoshop</span><i>✳</i> <span>Canva</span><i>✳</i> <span>Git</span><i>✳</i> <span>GitHub</span
+                                    ><i>✳</i> <span>FileZilla</span><i>✳</i> <span>VS Code</span><i>✳</i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ================ End Skills Section ================ -->
+
+            <!-- ================ Start Services Section ================ -->
+            <section class="pf-services" id="services">
+                <div class="container">
+                    <div class="pf-services-top pf-services-reveal">
+                        <div class="pf-services-label">
+                            <span>✳</span>
+                            WHAT I CAN DO FOR YOU
+                        </div>
+                        <span class="pf-services-index">(04 — SERVICES)</span>
+                    </div>
+                    <div class="pf-services-heading pf-services-reveal">
+                        <h2>What I <span>Do.</span></h2>
+                        <p>Building digital experiences through clean code, creative interactions and modern web technologies.</p>
+                    </div>
+                    <div class="pf-services-list">
+                        <article class="pf-service-item pf-services-reveal">
+                            <span class="pf-service-number">01 /</span>
+                            <div class="pf-service-title">
+                                <h3>Frontend Design & Development</h3>
+                                <div class="pf-service-tags">
+                                    <span>Clean Code</span>
+                                    <span>Responsive Websites</span>
+                                </div>
+                            </div>
+                            <p>Building modern, responsive and functional websites using HTML, CSS, JavaScript and Bootstrap.</p>
+                        </article>
+                        <article class="pf-service-item pf-services-reveal">
+                            <span class="pf-service-number">02 /</span>
+                            <div class="pf-service-title">
+                                <h3>Design to Code</h3>
+                                <div class="pf-service-tags">
+                                    <span>Figma to HTML</span>
+                                    <span>PSD to HTML</span>
+                                </div>
+                            </div>
+                            <p>
+                                Transforming visual designs and creative concepts into accurate, responsive and functional web interfaces.
+                            </p>
+                        </article>
+                        <article class="pf-service-item pf-services-reveal">
+                            <span class="pf-service-number">03 /</span>
+                            <div class="pf-service-title">
+                                <h3>Motion & Interactions</h3>
+                                <div class="pf-service-tags">
+                                    <span>Web Animations</span>
+                                    <span>Micro Interactions</span>
+                                </div>
+                            </div>
+                            <p>Creating smooth animations, engaging transitions and interactive elements that bring websites to life.</p>
+                        </article>
+                        <article class="pf-service-item pf-services-reveal">
+                            <span class="pf-service-number">04 /</span>
+                            <div class="pf-service-title">
+                                <h3>WordPress Customization</h3>
+                                <div class="pf-service-tags">
+                                    <span>CMS Management</span>
+                                    <span>Theme Customization</span>
+                                </div>
+                            </div>
+                            <p>Customizing WordPress layouts, managing website content and improving existing website functionality.</p>
+                        </article>
+                        <article class="pf-service-item pf-services-reveal">
+                            <span class="pf-service-number">05 /</span>
+                            <div class="pf-service-title">
+                                <h3>Performance Optimization</h3>
+                                <div class="pf-service-tags">
+                                    <span>Page Speed</span>
+                                    <span>Asset Optimization</span>
+                                </div>
+                            </div>
+                            <p>
+                                Improving website loading speed through optimized assets, efficient code and performance-focused
+                                development.
+                            </p>
+                        </article>
+                        <article class="pf-service-item pf-services-reveal">
+                            <span class="pf-service-number">06 /</span>
+                            <div class="pf-service-title">
+                                <h3>Maintenance & Support</h3>
+                                <div class="pf-service-tags">
+                                    <span>Bug Fixes</span>
+                                    <span>Website Updates</span>
+                                </div>
+                            </div>
+                            <p>
+                                Maintaining existing websites, resolving frontend issues and keeping content and functionality up to date.
+                            </p>
+                        </article>
+                    </div>
+                    <div class="pf-services-bottom pf-services-reveal">
+                        <div class="pf-services-availability">
+                            <span class="pf-services-dot"></span>
+                            <p>Available for freelance projects & collaborations.</p>
+                        </div>
+                        <a href="#contact" class="pf-btn">
+                            <span class="pf-btn-text">
+                                <span>Let's Work Together</span>
+                                <span aria-hidden="true">Let's Work Together</span>
+                            </span>
+                            <span class="pf-btn-icon" aria-hidden="true">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M5 19L19 5M5 5H19V19"
+                                        stroke="currentColor"
+                                        stroke-width="1.6"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!-- ================ End Services Section ================ -->
+
+            <!-- ================ Start Contact Section ================ -->
+            <section class="pf-contact" id="contact">
+                <div class="container">
+                    <div class="pf-contact-top pf-contact-reveal">
+                        <div class="pf-contact-label"><span>✳</span> HAVE A PROJECT IN MIND?</div>
+                        <span class="pf-contact-index">(05 — CONTACT)</span>
+                    </div>
+                    <div class="pf-contact-heading pf-contact-reveal">
+                        <div class="pf-contact-status"><span></span> AVAILABLE FOR WORK</div>
+                        <h2>Let's make it<br /><span>Happen.</span></h2>
+                        <p>
+                            Great projects begin with a simple conversation. Have an idea, a project or something exciting in mind? Let's
+                            talk.
+                        </p>
+                    </div>
+                    <div class="pf-contact-card pf-contact-reveal">
+                        <div class="pf-contact-row">
+                            <div class="pf-contact-info">
+                                <span>01 / DROP ME A LINE</span>
+                                <a href="mailto:himanshuweb09@gmail.com" id="pf-contact-email">himanshuweb09@gmail.com</a>
+                            </div>
+                            <div class="pf-contact-actions">
+                                <button type="button" class="pf-contact-copy" aria-label="Copy email address" title="Copy email address">
+                                    <svg
+                                        width="20"
+                                        height="20"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    >
+                                        <rect x="8" y="8" width="12" height="12" rx="2" />
+                                        <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
+                                    </svg>
+                                </button>
+                                <a href="mailto:himanshuweb09@gmail.com" class="pf-btn">
+                                    <span class="pf-btn-text">
+                                        <span>Send Email</span>
+                                        <span aria-hidden="true">Send Email</span>
+                                    </span>
+                                    <span class="pf-btn-icon" aria-hidden="true">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                            <path
+                                                d="M5 19L19 5M5 5H19V19"
+                                                stroke="currentColor"
+                                                stroke-width="1.6"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="pf-contact-row">
+                            <div class="pf-contact-info">
+                                <span>02 / PREFER A QUICK CHAT?</span>
+                                <a href="https://wa.me/917428538711" target="_blank" rel="noopener noreferrer">+91 74285 38711</a>
+                            </div>
+                            <div class="pf-contact-actions">
+                                <a href="https://wa.me/917428538711" target="_blank" rel="noopener noreferrer" class="pf-btn">
+                                    <span class="pf-btn-text">
+                                        <span>Start a Chat</span>
+                                        <span aria-hidden="true">Start a Chat</span>
+                                    </span>
+                                    <span class="pf-btn-icon" aria-hidden="true">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                            <path
+                                                d="M5 19L19 5M5 5H19V19"
+                                                stroke="currentColor"
+                                                stroke-width="1.6"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                            />
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="pf-contact-toast" role="status" aria-live="polite"></div>
+                    </div>
+                    <div class="pf-contact-socials pf-contact-reveal">
+                        <span>FIND ME ELSEWHERE</span>
+                        <div class="pf-contact-social-links">
+                            <a href="https://www.linkedin.com/in/himanshu-sharma-971a4a2b6/" target="_blank" rel="noopener noreferrer"
+                                >LinkedIn <i>↗</i></a
+                            >
+                            <a href="https://github.com/himanshu622" target="_blank" rel="noopener noreferrer">GitHub <i>↗</i></a>
+                        </div>
+                    </div>
+                    <div class="pf-contact-bottom pf-contact-reveal">
+                        <span>BASED IN INDIA</span>
+                        <span>AVAILABLE WORLDWIDE ✳</span>
+                    </div>
+                </div>
+            </section>
+            <!-- ================ End Contact Section ================ -->
+        </main>
+
+        <!-- ================ Start Footer Section ================ -->
+        <footer class="pf-footer">
+            <div class="container">
+                <div class="pf-footer-top pf-footer-reveal">
+                    <a href="#home" class="pf-footer-logo" aria-label="Home">
+                        <img src="./assets/images/logo/hs-logo-white.png" alt="Himanshu Sharma Logo" />
+                    </a>
+                    <div class="pf-footer-status">
+                        <span></span>
+                        AVAILABLE FOR WORK
+                    </div>
+                </div>
+                <div class="pf-footer-main pf-footer-reveal">
+                    <div class="pf-footer-content">
+                        <h2>Have something <span>in mind?</span></h2>
+                        <p>Let's create something together.</p>
+                        <a href="mailto:himanshuweb09@gmail.com" class="pf-footer-email">
+                            himanshuweb09@gmail.com
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M5 19L19 5M5 5H19V19"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="pf-footer-action">
+                        <a href="#home" class="pf-btn">
+                            <span class="pf-btn-text">
+                                <span>Back to Top</span>
+                                <span aria-hidden="true">Back to Top</span>
+                            </span>
+                            <span class="pf-btn-icon" aria-hidden="true">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M12 19V5M5 12L12 5L19 12"
+                                        stroke="currentColor"
+                                        stroke-width="1.6"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    />
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+                <div class="pf-footer-name pf-footer-reveal">
+                    <svg viewBox="0 0 1400 155" role="img" aria-label="Himanshu Sharma">
+                        <defs>
+                            <radialGradient id="pf-footer-glow" gradientUnits="userSpaceOnUse" cx="700" cy="75" r="320">
+                                <stop offset="0%" stop-color="#ffffff" />
+                                <stop offset="25%" stop-color="#dddddd" />
+                                <stop offset="55%" stop-color="#555555" />
+                                <stop offset="100%" stop-color="#171717" />
+                            </radialGradient>
+                        </defs>
+                        <text
+                            x="700"
+                            y="125"
+                            text-anchor="middle"
+                            textLength="1380"
+                            lengthAdjust="spacingAndGlyphs"
+                            class="pf-footer-name-text"
+                        >
+                            HIMANSHU SHARMA
+                        </text>
+                    </svg>
+                </div>
+            </div>
+        </footer>
+        <!-- ================ End Footer Section ================ -->
+
+        <!-- ================ Start Intro Animation ================ -->
+        <div class="pf-intro" id="pf-intro" aria-hidden="true">
+            <div class="pf-intro-content">
+                <div class="pf-intro-logo">
+                    <img src="./assets/images/logo/hs-logo-white.png" alt="" />
+                </div>
+                <div class="pf-intro-loader">
+                    <span></span>
+                </div>
+            </div>
         </div>
-        <!-- Content Block - Works Gallery End -->
-
-      </section>
-      <!-- Portfolio Section End -->
-
-
-      <!-- Resume Section Start -->
-      <section id="resume" class="inner resume">
-
-        <!-- Content Block - H2 Section Title Start -->
-        <div class="content__block block-large">
-          <p class="h2__subtitle animate-in-up">
-            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="13px" height="13px" viewBox="0 0 13 13"
-              fill="currentColor">
-              <path fill="currentColor" d="M5.6,12.6c-0.5-0.8-0.7-2.4-1.7-3.5c-1-1-2.7-1.2-3.5-1.7C-0.1,7-0.1,6,0.4,5.6c0.8-0.5,2.3-0.6,3.5-1.8
-                  C5,2.8,5.1,1.2,5.6,0.4C6-0.1,7-0.1,7.4,0.4c0.5,0.8,0.7,2.4,1.8,3.5c1.2,1.2,2.6,1.2,3.5,1.7c0.6,0.4,0.6,1.4,0,1.7
-                  C11.8,7.9,10.2,8,9.1,9.1c-1,1-1.2,2.7-1.7,3.5C7,13.1,6,13.1,5.6,12.6z" />
-            </svg>
-            <span>Resume</span>
-          </p>
-          <h2 class="h2__title animate-in-up">Education and practical experience</h2>
-          <p class="h2__text animate-in-up">
-            I am a passionate Frontend Developer skilled in creating responsive and user-friendly websites using HTML,
-            CSS, JavaScript, and Bootstrap. With hands-on experience in website development, UI implementation, and
-            performance improvements, I focus on clean design, structured code, and seamless user experiences. I enjoy
-            turning ideas into functional digital solutions while continuously learning and improving my skills.
-          </p>
-          <a class="btn mobile-vertical btn-default btn-hover btn-hover-outline-mobile animate-headline mt-5"
-            href="./img/works/HIMANSHU-SHARMA-RESUME.pdf">
-            <span class="btn-caption">Download CV</span>
-            <i class="ph-bold ph-download-simple"></i>
-          </a>
-        </div>
-        <!-- Content Block - H2 Section Title End -->
-
-        <!-- Content Block - Education Start -->
-        <div class="content__block block-large">
-
-          <!-- H3 Block Start -->
-          <div class="section-h3">
-            <h3 class="h3__title animate-in-up">My Education</h3>
-          </div>
-          <!-- H3 Block End -->
-
-          <!-- Education Lines Start -->
-          <div class="container-fluid p-0 resume-lines">
-            <!-- education single item -->
-            <div class="row g-0 resume-lines__item animate-in-up">
-              <div class="col-12 col-md-2">
-                <span class="resume-lines__date animate-in-up">2022 - 2025</span>
-              </div>
-              <div class="col-12 col-md-5">
-                <h5 class="resume-lines__title animate-in-up">Bachelor of Arts</h5>
-                <p class="resume-lines__source animate-in-up">
-                  <a href="#0" class="text-link-bold" target="_blank">Delhi University (DU)</a>
-                </p>
-              </div>
-              <div class="col-12 col-md-5">
-                <p class="small resume-lines__descr animate-in-up">Gained a strong academic foundation with a focus on
-                  communication, analytical thinking, and problem-solving skills that support my work in frontend
-                  development and web design.</p>
-              </div>
-            </div>
-            <!-- education single item -->
-            <div class="row g-0 resume-lines__item animate-in-up">
-              <div class="col-12 col-md-2">
-                <span class="resume-lines__date animate-in-up">2024 </span>
-              </div>
-              <div class="col-12 col-md-5">
-                <h5 class="resume-lines__title animate-in-up">Website Designing</h5>
-                <p class="resume-lines__source animate-in-up">
-                  <a href="#0" class="text-link-bold" target="_blank">Vision Academy</a>
-                </p>
-              </div>
-              <div class="col-12 col-md-5">
-                <p class="small resume-lines__descr animate-in-up">Completed hands-on training in website designing with
-                  a strong focus on modern layouts, responsiveness, and real-world project execution.</p>
-              </div>
-            </div>
-            <!-- education single item -->
-            <div class="row g-0 resume-lines__item animate-in-up">
-              <div class="col-12 col-md-2">
-                <span class="resume-lines__date animate-in-up">2020 - 2022</span>
-              </div>
-              <div class="col-12 col-md-5">
-                <h5 class="resume-lines__title animate-in-up">10th - 12th</h5>
-                <p class="resume-lines__source animate-in-up">
-                  <a href="#0" class="text-link-bold" target="_blank">Delhi United Christian Sr. Secondary School</a>
-                </p>
-              </div>
-              <div class="col-12 col-md-5">
-                <p class="small resume-lines__descr animate-in-up">Completed secondary and senior secondary education
-                  with an emphasis on core subjects, discipline, and foundational computer knowledge.</p>
-              </div>
-            </div>
-          </div>
-          <!-- Education Lines End -->
-
-        </div>
-        <!-- Content Block - Education End -->
-
-        <!-- Content Block - Experience Start -->
-        <div class="content__block block-large">
-
-          <!-- H3 Block Start -->
-          <div class="section-h3">
-            <h3 class="h3__title animate-in-up">Work Experience</h3>
-          </div>
-          <!-- H3 Block End -->
-
-          <!-- Experience Lines Start -->
-          <div class="container-fluid p-0 resume-lines">
-            <!-- experience single item -->
-            <div class="row g-0 resume-lines__item animate-in-up">
-              <div class="col-12 col-md-2">
-                <span class="resume-lines__date animate-in-up">June 2024 - Present</span>
-              </div>
-              <div class="col-12 col-md-5">
-                <h5 class="resume-lines__title animate-in-up">Website Developer</h5>
-                <p class="resume-lines__source animate-in-up">Ran Technology</p>
-              </div>
-              <div class="col-12 col-md-5">
-                <p class="small resume-lines__descr animate-in-up">Working on website development, UI implementation,
-                  updates, and performance improvements while collaborating with the team to deliver client-ready
-                  solutions.</p>
-              </div>
-            </div>
-            <!-- experience single item -->
-            <!-- <div class="row g-0 resume-lines__item animate-in-up">
-              <div class="col-12 col-md-2">
-                <span class="resume-lines__date animate-in-up">Mar 2024 - May 2024</span>
-              </div>
-              <div class="col-12 col-md-5">
-                <h5 class="resume-lines__title animate-in-up">Digital Marketing / Photoshoot</h5>
-                <p class="resume-lines__source animate-in-up">Laudable Studio </p>
-              </div>
-              <div class="col-12 col-md-5">
-                <p class="small resume-lines__descr animate-in-up">Managed social media content, assisted in photoshoots, and supported digital campaigns to improve brand visibility and engagement.</p>
-              </div>
-            </div> -->
-            <!-- experience single item -->
-            <!-- <div class="row g-0 resume-lines__item animate-in-up">
-              <div class="col-12 col-md-2">
-                <span class="resume-lines__date animate-in-up">Dec 2022 - Feb 2024</span>
-              </div>
-              <div class="col-12 col-md-5">
-                <h5 class="resume-lines__title animate-in-up">Digital Social Media <br> Handle</h5>
-                <p class="resume-lines__source animate-in-up">Technetium World </p>
-              </div>
-              <div class="col-12 col-md-5">
-                <p class="small resume-lines__descr animate-in-up">Handled social media accounts, content posting, and basic performance tracking to maintain consistent online presence.</p>
-              </div>
-            </div> -->
-          </div>
-          <!-- Experience Lines End -->
-
-        </div>
-        <!-- Content Block - Experience End -->
-
-        <!-- Content Block - H3 Block Start -->
-        <div class="content__block">
-          <div class="section-h3 section-h3-grid">
-            <h3 class="h3__title animate-in-up">My favourite tools</h3>
-          </div>
-        </div>
-        <!-- Content Block - H3 Block End -->
-
-        <!-- Content Block - Tools List Start -->
-        <div class="content__block grid-block block-large">
-          <!-- Tools List Start -->
-          <div class="tools-cards d-flex justify-content-start flex-wrap">
-            <!-- tools simgle item -->
-            <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="img/icons/icon-html.svg" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">HTML5</h6>
-              </div>
-            </div>
-            <!-- tools simgle item -->
-            <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="img/icons/icon-css.svg" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">CSS3</h6>
-              </div>
-            </div>
-            <!-- tools simgle item -->
-            <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="./img/skills/javascript.svg" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">JavaScript</h6>
-              </div>
-            </div>
-            <!-- tools simgle item -->
-            <!-- tools simgle item -->
-            <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="./img/skills/jquery.png" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">jquery</h6>
-              </div>
-            </div>
-            <!-- tools simgle item -->
-            <!-- tools simgle item -->
-            <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="./img/skills/php.png" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">Php</h6>
-              </div>
-            </div>
-            <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="./img/skills/Bootstrap_logo.svg.png" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">Bootstrap</h6>
-              </div>
-            </div>
-            <!-- tools simgle item -->
-            <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="img/icons/icon-photoshop.svg" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">Photoshop</h6>
-              </div>
-            </div>
-            <!-- tools simgle item -->
-            <!-- <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="img/skills/FileZilla.svg" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">FileZilla</h6>
-              </div>
-            </div> -->
-            <!-- tools simgle item -->
-            <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="./img/skills/canva.svg" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">Canva</h6>
-              </div>
-            </div>
-            <!-- tools simgle item -->
-            <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="./img/skills/github.png" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">Github</h6>
-              </div>
-            </div>
-            <!-- tools simgle item -->
-            <!-- <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="./img/skills/hostinger.png" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">Hostinger</h6>
-              </div>
-            </div> -->
-            <!-- tools simgle item -->
-            <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-              <div class="tools-cards__card">
-                <img class="tools-cards__icon animate-in-up" src="./img/skills/visual-studio-code.svg" alt="Tools Icon">
-                <h6 class="tools-cards__caption animate-in-up">Visual Studio</h6>
-              </div>
-            </div>
-
-
-
-          </div>
-          <!-- Tools List End -->
-        </div>
-        <!-- Content Block - Tools List End -->
-
-
-
-      </section>
-      <!-- Resume Section End -->
-
-      <!-- Contact Section Start -->
-      <section id="contact" class="inner contact pt-0">
-
-        <!-- Content Block - H2 Section Title Start -->
-        <div class="content__block section-title">
-          <p class="h2__subtitle  animate-in-up">
-            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="13px" height="13px" viewBox="0 0 13 13"
-              fill="currentColor">
-              <path fill="currentColor" d="M5.6,12.6c-0.5-0.8-0.7-2.4-1.7-3.5c-1-1-2.7-1.2-3.5-1.7C-0.1,7-0.1,6,0.4,5.6c0.8-0.5,2.3-0.6,3.5-1.8
-                  C5,2.8,5.1,1.2,5.6,0.4C6-0.1,7-0.1,7.4,0.4c0.5,0.8,0.7,2.4,1.8,3.5c1.2,1.2,2.6,1.2,3.5,1.7c0.6,0.4,0.6,1.4,0,1.7
-                  C11.8,7.9,10.2,8,9.1,9.1c-1,1-1.2,2.7-1.7,3.5C7,13.1,6,13.1,5.6,12.6z" />
-            </svg>
-            <span>Contact</span>
-          </p>
-          <h2 class="h2__title  animate-in-up">Let's make something awesome together!</h2>
-        </div>
-        <!-- Content Block - H2 Section Title End -->
-
-
-        <!-- Content Block - Socials Cards Start -->
-        <div class="content__block grid-block mb-5">
-          <div class="socials-cards d-flex justify-content-start flex-wrap">
-
-            <!-- WhatsApp -->
-            <div class="socials-cards__item d-flex grid-item-s animate-card-5">
-              <div class="socials-cards__card">
-                <i class="ph-bold ph-whatsapp-logo"></i>
-                <a class="socials-cards__link" href="https://wa.me/917428538711" target="_blank"></a>
-              </div>
-            </div>
-
-            <!-- Instagram -->
-            <div class="socials-cards__item d-flex grid-item-s animate-card-5">
-              <div class="socials-cards__card">
-                <i class="ph-bold ph-instagram-logo"></i>
-                <a class="socials-cards__link" href="https://www.instagram.com/himanshu__sh_/" target="_blank"></a>
-              </div>
-            </div>
-
-            <!-- Email -->
-            <div class="socials-cards__item d-flex grid-item-s animate-card-5">
-              <div class="socials-cards__card">
-                <i class="ph-bold ph-envelope-simple"></i>
-                <a class="socials-cards__link"
-                  href="https://mail.google.com/mail/?view=cm&fs=1&to=himanshush0055@gmail.com" target="_blank"></a>
-              </div>
-            </div>
-
-            <!-- Message (SMS) -->
-            <div class="socials-cards__item d-flex grid-item-s animate-card-5">
-              <div class="socials-cards__card">
-                <i class="ph-bold ph-chat-text"></i>
-                <a class="socials-cards__link" href="sms:+917428538711"></a>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <!-- Content Block - Socials Cards End -->
-
-
-
-        <!-- Content Block - Teaser Start -->
-        <div class="content__block">
-          <div class="teaser pt-0">
-            <p class="teaser__text animate-in-up">
-              Want to know more about me, tell me
-              about your project or just to say hello?
-              <a class="text-link-bold" href="mailto:himanshush0055@gmail.com?subject=Message%20from%20your%20website">
-                Drop me a line
-              </a>
-              and I'll get back
-              as soon as possible.
-            </p>
-          </div>
-        </div>
-        <!-- Content Block - Teaser End -->
-
-        <!-- Content Block - Contact Data Start -->
-        <div class="content__block">
-          <div class="container-fluid p-0 contact-lines animate-in-up">
-            <div class="row g-0 contact-lines__item">
-              <!-- data item -->
-              <div class="col-12 col-md-4 contact-lines__data">
-                <p class="contact-lines__title animate-in-up">Location</p>
-                <p class="contact-lines__text animate-in-up">
-                  New Delhi
-                </p>
-              </div>
-              <!-- data item -->
-              <div class="col-12 col-md-4 contact-lines__data">
-                <p class="contact-lines__title animate-in-up">Phone</p>
-                <p class="contact-lines__text animate-in-up">
-                  <a class="text-link-bold" href="tel:91+7428538711">91+7428538711</a>
-                </p>
-              </div>
-              <!-- data item -->
-              <div class="col-12 col-md-4 contact-lines__data">
-                <p class="contact-lines__title animate-in-up">Email</p>
-                <p class="contact-lines__text animate-in-up">
-                  <a
-                    href="mailto:himanshush0055@gmail.com?subject=Message%20from%20your%20site">himanshush0055@gmail.com</a>
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Content Block - Contact Data End -->
-
-      </section>
-      <!-- Contact Section End -->
-
-    </div>
-  </div>
-  <!-- Page Content End -->
-
-  <!-- Root element of PhotoSwipe. Must have class pswp. -->
-  <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
-
-    <!-- Background of PhotoSwipe.
-      It's a separate element, as animating opacity is faster than rgba(). -->
-    <div class="pswp__bg"></div>
-
-    <!-- Slides wrapper with overflow:hidden. -->
-    <div class="pswp__scroll-wrap">
-
-      <!-- Container that holds slides. PhotoSwipe keeps only 3 slides in DOM to save memory. -->
-      <!-- don't modify these 3 pswp__item elements, data is added later on. -->
-      <div class="pswp__container">
-        <div class="pswp__item"></div>
-        <div class="pswp__item"></div>
-        <div class="pswp__item"></div>
-      </div>
-
-      <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
-      <div class="pswp__ui pswp__ui--hidden">
-
-        <div class="pswp__top-bar">
-
-          <!--  Controls are self-explanatory. Order can be changed. -->
-
-          <div class="pswp__counter"></div>
-
-          <button class="pswp__button pswp__button--close link-s" title="Close (Esc)"></button>
-
-          <button class="pswp__button pswp__button--share link-s" title="Share"></button>
-
-          <button class="pswp__button pswp__button--fs link-s" title="Toggle fullscreen"></button>
-
-          <button class="pswp__button pswp__button--zoom link-s" title="Zoom in/out"></button>
-
-          <!-- Preloader demo http://codepen.io/dimsemenov/pen/yyBWoR -->
-          <!-- element will get class pswp__preloader-active when preloader is running -->
-          <div class="pswp__preloader">
-            <div class="pswp__preloader__icn">
-              <div class="pswp__preloader__cut">
-                <div class="pswp__preloader__donut"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
-          <div class="pswp__share-tooltip"></div>
-        </div>
-
-        <button class="pswp__button pswp__button--arrow--left link-s" title="Previous (arrow left)"></button>
-
-        <button class="pswp__button pswp__button--arrow--right link-s" title="Next (arrow right)"></button>
-
-        <div class="pswp__caption">
-          <div class="pswp__caption__center"></div>
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-  <!-- Load Scripts Start -->
-  <script src="js/libs.min.js"></script>
-  <script>
-    const content = document.querySelector('body');
-    const imgLoad = imagesLoaded(content);
-    imgLoad.on('done', instance => {
-      setTimeout(() => {
-        document.getElementById("svgBackground").classList.add("loaded");
-      }, "1000");
-    });
-  </script>
-  <script src="js/app.js"></script>
-  <script src="js/gallery-init.js"></script>
-  <!-- Load Scripts End -->
-
-</body>
-
+        <!-- ================ End Intro Animation ================ -->
+        <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.17/dist/lenis.min.js"></script>
+        <script src="./assets/js/main.js"></script>
+    </body>
 </html>
